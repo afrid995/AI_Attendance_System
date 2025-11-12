@@ -1,0 +1,8 @@
+numpy==1.26.4
+opencv-python==4.10.0.84
+insightface==0.7.3
+onnxruntime==1.18.0
+faiss-cpu==1.8.0.post1
+pillow==10.4.0
+python-dotenv==1.0.1
+sqlite-utils==3.37
